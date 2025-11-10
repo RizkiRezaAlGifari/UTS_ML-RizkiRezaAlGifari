@@ -1,0 +1,2 @@
+Akurasi: 88,89%
+Prediksi Contoh: hoax

@@ -1,0 +1,51 @@
+Id,Title,Content,Label
+1,Pemerintah Bagikan Uang Tunai,Pemerintah akan memberikan uang tunai 1 juta rupiah kepada seluruh warga tanpa verifikasi,hoax
+2,Posyandu Desa Buka Setiap Minggu,Posyandu Desa Konoha melayani pemeriksaan balita dan lansia setiap minggu,tidak_hoax
+3,Minum Air Garam Sembuhkan Covid,Postingan ini menyebutkan air garam bisa menyembuhkan Covid tanpa vaksinasi,hoax
+4,Festival Desa Konoha Digelar,Festival tahunan desa akan diadakan akhir bulan ini dengan partisipasi warga,netral
+5,PLN Gratiskan Listrik Selamanya,Pengumuman palsu menyatakan bahwa listrik kini gratis selamanya,hoax
+6,Puskesmas Luncurkan Program Sehat,Puskesmas resmi meluncurkan program pemeriksaan gratis untuk ibu hamil,tidak_hoax
+7,Warga Gotong Royong Bangun Pos Kamling,Warga bergotong royong membangun pos ronda di RT 04,netral
+8,Makan Nasi dengan Garam Bisa Cegah Kanker,Artikel ini mengklaim makan nasi dan garam bisa mencegah kanker,hoax
+9,Desa Konoha Raih Penghargaan Lingkungan,Desa Konoha mendapatkan penghargaan nasional karena program daur ulang,tidak_hoax
+10,Hujan Es Akibat Dosa Manusia,Pesan berantai di media sosial menyebut hujan es disebabkan oleh dosa manusia,hoax
+11,Warga Gelar Lomba 17 Agustus,Kegiatan lomba 17 Agustus diadakan meriah di balai desa,netral
+12,Minyak Goreng Bisa Jadi Bahan Bakar Mobil,Artikel palsu menyebutkan minyak goreng bisa langsung dipakai jadi bahan bakar,hoax
+13,Kementerian Kesehatan Umumkan Vaksin Baru,Kemenkes resmi mengumumkan vaksin baru untuk penyakit flu,tidak_hoax
+14,Desa Konoha Luncurkan Aplikasi Informasi Publik,Pemerintah desa membuat aplikasi layanan publik berbasis digital,tidak_hoax
+15,Air Kelapa Bisa Mengobati Semua Penyakit,Pesan berantai mengklaim air kelapa bisa menyembuhkan semua penyakit,hoax
+16,Balai Desa Konoha Dibuka 24 Jam,Balai desa kini buka 24 jam untuk pelayanan warga,netral
+17,Pemerintah Naikkan Pajak Hingga 300 Persen,Berita palsu menyebut pajak desa naik drastis tahun ini,hoax
+18,Petani Panen Raya di Sawah Barat,Petani berhasil panen padi melimpah di lahan sawah barat,tidak_hoax
+19,Warga Bakar Kantor Desa Karena Hoax,Video viral menampilkan kebakaran palsu kantor desa,hoax
+20,Pengajian Mingguan Berjalan Lancar,Kegiatan keagamaan rutin di masjid desa berlangsung khidmat,netral
+21,Minyak Jelantah Bisa Jadi Solar,Postingan ini mengklaim minyak jelantah bisa langsung dipakai untuk bahan bakar kendaraan,hoax
+22,Warga Bersihkan Sungai Bersama,Kegiatan gotong royong warga dalam menjaga kebersihan sungai desa,netral
+23,Pemerintah Keluarkan Bantuan Bibit,Desa mendapatkan bantuan bibit unggul dari dinas pertanian,tidak_hoax
+24,Minum Kopi 10 Cangkir Sehari Panjang Umur,Artikel ini menyebut bahwa minum kopi berlebihan bisa memperpanjang umur,hoax
+25,Desa Konoha Bangun Internet Gratis,Proyek desa menyediakan akses internet gratis untuk warga,tidak_hoax
+26,Air Cucian Beras Bisa Jadi Obat Mata,Postingan media sosial mengklaim hal tersebut tanpa bukti medis,hoax
+27,Anak Muda Gelar Festival Musik,Kegiatan pemuda desa yang menampilkan band lokal,netral
+28,Presiden Datang ke Konoha,Pemberitaan resmi terkait kunjungan kerja Presiden ke daerah,tidak_hoax
+29,Bayi Bisa Bicara Setelah Lahir,Artikel viral berisi klaim palsu tanpa dasar ilmiah,hoax
+30,Warga Tanam Pohon Serentak,Program penghijauan yang diikuti seluruh warga desa,netral
+31,Pemerintah Akan Beri Motor Gratis,Pesan palsu beredar bahwa pemerintah akan membagikan motor kepada masyarakat,hoax
+32,Petani Konoha Gunakan Pupuk Organik,Petani kini menggunakan pupuk alami yang ramah lingkungan,tidak_hoax
+33,Langit Merah Tanda Kiamat,Hoax yang menyebar di media sosial mengaitkan warna langit dengan kiamat,hoax
+34,Warga Renovasi Balai Desa,Kegiatan renovasi dilakukan dengan swadaya masyarakat,netral
+35,Pemerintah Dirikan Pusat Layanan Publik Baru,Pembangunan kantor layanan terpadu resmi dimulai,tidak_hoax
+36,Minum Cuka Setiap Hari Bisa Sembuhkan Diabetes,Artikel palsu mengklaim minum cuka bisa menyembuhkan diabetes,hoax
+37,Warga Ikuti Pelatihan Digital,Desa mengadakan pelatihan dasar komputer untuk UMKM,netral
+38,Puskesmas Tambah Tenaga Medis Baru,Kepala puskesmas mengumumkan penambahan tenaga medis baru,tidak_hoax
+39,Makan Batu Bisa Jadi Obat Asam Urat,Konten viral menyebar klaim konyol tanpa dasar ilmiah,hoax
+40,Kegiatan Donor Darah Desa,Kegiatan sosial donor darah diikuti ratusan warga,netral
+41,Pemerintah Kirim Bantuan ke Korban Banjir,Kementerian Sosial mengirim bantuan logistik ke wilayah terdampak,tidak_hoax
+42,Bulan Akan Jatuh ke Bumi Malam Ini,Artikel palsu menyebar berita aneh soal pergerakan bulan,hoax
+43,Remaja Desa Buat Aplikasi Lokal,Anak muda Konoha membuat aplikasi belanja hasil tani,tidak_hoax
+44,Warga Adakan Pasar Murah,Kegiatan ekonomi untuk membantu warga berpenghasilan rendah,netral
+45,Minum Air Putih Berlebihan Bisa Mati,Postingan clickbait menyebar ketakutan tanpa bukti ilmiah,hoax
+46,Pemerintah Resmikan Jalan Baru,Jalan penghubung antardesa resmi dibuka oleh bupati,tidak_hoax
+47,Warga Gotong Royong Bersihkan Masjid,Kegiatan bersih-bersih menjelang bulan Ramadan,netral
+48,Minum Es Batu Bisa Sebabkan Kanker,Hoax populer tanpa dasar ilmiah menyebut minum es batu berbahaya,hoax
+49,Desa Konoha Terima Penghargaan Transparansi,Desa Konoha meraih penghargaan dalam tata kelola pemerintahan,tidak_hoax
+50,Kegiatan Seni dan Budaya Desa,Pagelaran budaya diadakan untuk melestarikan tradisi lokal,netral
